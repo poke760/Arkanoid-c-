@@ -13,7 +13,7 @@ namespace Arkanoid
         List<PictureBox> Blocchi = new List<PictureBox>()
         {
             
-
+            //test
 
         };
         public Form1()
